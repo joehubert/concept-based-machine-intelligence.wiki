@@ -30,7 +30,9 @@ At the lowest level in the model, concept comparisons can be evaluated mathemati
 The following section provides a brief comparison and contrast between the setup and operation of large language models (LLMs) and CBMI.
 Table Summarization
 This table indicates how the LLM and CBMI configuration and operation differ.
+
 | Aspect | LLM | CBMI |
+| ------ | ---- | ---- |
 | Transparency | May not be evident as to how decisions were made. | Conceptual evaluation can be visibly reported by system. |
 | Data dependency | Trained on vast amounts of intentionally redundant data. | Configured with “just enough” concept model data. |
 | Generation of content | Based on patterns | Based on conceptual evaluation. |
